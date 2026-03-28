@@ -1,0 +1,23 @@
+{
+  "name": "cdktf-azure-content-safety",
+  "version": "0.1.0",
+  "description": "CDKTF reusable construct for Azure Content Safety using native azurerm resources",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "get": "cdktf get",
+    "build": "tsc",
+    "synth": "cdktf synth",
+    "compile": "tsc --pretty",
+    "watch": "tsc -w",
+    "test": "jest"
+  },
+  "dependencies": {
+    "cdktf": "^0.21.0",
+    "constructs": "^10.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0"
+  }
+}

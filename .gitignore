@@ -1,0 +1,8 @@
+node_modules/
+dist/
+cdktf.out/
+.gen/
+terraform.tfstate*
+*.js
+*.d.ts
+!jest.config.js

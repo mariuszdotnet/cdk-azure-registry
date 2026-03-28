@@ -1,0 +1,14 @@
+{
+  "language": "typescript",
+  "app": "npx ts-node main.ts",
+  "projectId": "cdktf-azure-content-safety",
+  "sendCrashReports": false,
+  "terraformProviders": [
+    {
+      "name": "azurerm",
+      "source": "hashicorp/azurerm",
+      "version": "~> 4.0"
+    }
+  ],
+  "terraformModules": []
+}
